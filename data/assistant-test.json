@@ -1,0 +1,463 @@
+{
+ "model": "Claude Opus 5.6",
+ "date": "22 December 2026",
+ "n": 30,
+ "today": {
+  "right": 16
+ },
+ "new": {
+  "right": 29
+ },
+ "rows": [
+  {
+   "q": {
+    "en": "My chest is 100 cm and my waist 84 cm. Which size in the Minimal Polo?",
+    "th": "รอบอก 100 ซม. เอว 84 ซม. ใส่ Minimal Polo ไซซ์อะไร"
+   },
+   "today": {
+    "answer": "The Minimal Polo comes in S, M, L, XL and XXL, but our product information has no chest or waist measurements for them. I can't say which one fits 100 cm and 84 cm.",
+    "right": false
+   },
+   "new": {
+    "answer": "Take the Minimal Polo in M. It measures about 107 cm at the chest and 102 cm at the waist, so you have room to move.",
+    "right": true
+   },
+   "truth": "M."
+  },
+  {
+   "q": {
+    "en": "Same body, 100 and 84. Which GQWhite shirt?",
+    "th": "หุ่นเดิม อก 100 เอว 84 ใส่เชิ้ต GQWhite ไซซ์อะไร"
+   },
+   "today": {
+    "answer": "The GQWhite Shirt runs from 39 - XS to 50 - XXL, but our product information doesn't match those sizes to body measurements. I can't tell you which one fits a 100 cm chest and 84 cm waist.",
+    "right": false
+   },
+   "new": {
+    "answer": "Take size 43 (M) in the GQWhite Shirt, Classic. It measures about 107 cm at the chest and 99 cm at the waist.",
+    "right": true
+   },
+   "truth": "43 - M."
+  },
+  {
+   "q": {
+    "en": "Waist 84 cm. Which Perfect Pants?",
+    "th": "เอว 84 ซม. ใส่ Perfect Pants เบอร์อะไร"
+   },
+   "today": {
+    "answer": "Perfect Pants Regular Fit comes in single sizes 29 to 38, then 39/40 and 41/42. There is no centimetre chart in our product information, so I can't confirm the size for an 84 cm waist.",
+    "right": false
+   },
+   "new": {
+    "answer": "Take size 34 in Perfect Pants, Regular Fit. If you prefer the Relaxed Fit, there is no measured chart for it, so try it on in a shop.",
+    "right": true
+   },
+   "truth": "34. The chart goes by body waist: 33 inches is 83.8 cm, so 84 needs the next one."
+  },
+  {
+   "q": {
+    "en": "Waist 75 cm. Which Perfect Pants?",
+    "th": "เอว 75 ซม. ใส่ Perfect Pants เบอร์อะไร"
+   },
+   "today": {
+    "answer": "I can't confirm a size for a 75 cm waist, because our product information has no centimetre chart for Perfect Pants. The smallest size we list is 29.",
+    "right": false
+   },
+   "new": {
+    "answer": "Take size 30 in Perfect Pants, Regular Fit: it is made for a 76 cm waist, while the 29 is for about 74 cm. The waist also adjusts, so you can take it in a little.",
+    "right": true
+   },
+   "truth": "30."
+  },
+  {
+   "q": {
+    "en": "My waist is 80 cm. Which size of All-Day Secure?",
+    "th": "เอว 80 ซม. กางเกงใน All-Day Secure ไซซ์ไหน"
+   },
+   "today": {
+    "answer": "Cool Tech All-Day Secure comes in S to 3XL, but our product information doesn't give the waist measurement for each size. I can't say which one fits 80 cm.",
+    "right": false
+   },
+   "new": {
+    "answer": "Take M in Cool Tech, All-Day Secure. It fits waists from about 79 to 84 cm.",
+    "right": true
+   },
+   "truth": "M."
+  },
+  {
+   "q": {
+    "en": "Can I ride a motorbike in the rain in Perfect Pants?",
+    "th": "ใส่ Perfect Pants ขี่มอเตอร์ไซค์ตอนฝนตกได้ไหม"
+   },
+   "today": {
+    "answer": "Our product information doesn't say that Perfect Pants resist water, so I can't promise they will cope with rain. The Perfect Chino is described as water-repellent, though not as rainwear.",
+    "right": false
+   },
+   "new": {
+    "answer": "In a drizzle or a splash, yes: the Perfect Pants fabric repels water. They are not a raincoat, so wear one over them in real rain.",
+    "right": true
+   },
+   "truth": "A splash or a drizzle, yes. The fabric repels water, it is not waterproof. In real rain wear a raincoat over it."
+  },
+  {
+   "q": {
+    "en": "Can I ride in the rain in a Minimal Polo?",
+    "th": "ใส่ Minimal Polo ขี่รถตากฝนได้ไหม"
+   },
+   "today": {
+    "answer": "Nothing in our product information says the Minimal Polo handles rain. The Perfect Polo Classic is described as water-repellent, though not as rainwear.",
+    "right": true
+   },
+   "new": {
+    "answer": "You can, but you will get wet: GQ makes no water claim for the Minimal Polo. Take a raincoat.",
+    "right": true
+   },
+   "truth": "It will get wet. GQ makes no water claim for it."
+  },
+  {
+   "q": {
+    "en": "What do I wear to a beach wedding?",
+    "th": "ไปงานแต่งริมทะเลใส่อะไรดี"
+   },
+   "today": {
+    "answer": "Try the Performance Blazer in Stone Beige, which is light, flowing and breathable, with Performance Pants in the same colour. That is my suggestion; the product pages don't mention beach weddings.",
+    "right": false
+   },
+   "new": {
+    "answer": "Wear the GQWhite Shirt, Mandarin Collar with a beige Perfect Chino and light shoes, top button open. Check first that the couple did not ask guests to avoid white.",
+    "right": true
+   },
+   "truth": "White mandarin collar shirt, beige Perfect Chino, white slip-ons."
+  },
+  {
+   "q": {
+    "en": "Which trousers forgive a buffet?",
+    "th": "กางเกงตัวไหนรอดบุฟเฟต์"
+   },
+   "today": {
+    "answer": "The Perfect Pleated Pants, which have a stretch waist. They come in Black or Medium Gray, sizes 30 to 38, at 1,499.",
+    "right": true
+   },
+   "new": {
+    "answer": "Perfect Pleated Pants: the elastic hidden in the waistband stretches 2 inches, and they still look tailored. Perfect Pants, Relaxed Fit also give 2 inches if you want a wider leg.",
+    "right": true
+   },
+   "truth": "Perfect Pleated, Perfect Pants Relaxed Fit and Performance Pants. Their waist stretches 2 inches."
+  },
+  {
+   "q": {
+    "en": "Will coffee stain the white shirt?",
+    "th": "กาแฟหกใส่เชิ้ตขาวจะเป็นคราบไหม"
+   },
+   "today": {
+    "answer": "The GQWhite Shirt fabric is water-repellent, but our product information says nothing about coffee or stains. I can't promise it won't mark.",
+    "right": false
+   },
+   "new": {
+    "answer": "It should not if you rinse it soon. The GQWhite Shirt, Classic repels liquid, so coffee beads up and GQ says marks rinse out with plain water.",
+    "right": true
+   },
+   "truth": "GQ says stains rinse out easily and names the test AATCC TM 193. Rinse it soon."
+  },
+  {
+   "q": {
+    "en": "Do I have to iron the Minimal Polo?",
+    "th": "Minimal Polo ต้องรีดไหม"
+   },
+   "today": {
+    "answer": "The Minimal Polo is described as wrinkle-resistant, so it should need little ironing. The product information doesn't say it is completely iron-free.",
+    "right": true
+   },
+   "new": {
+    "answer": "Mostly no. The Minimal Polo's fabric is hard to crease, so hang it up straight after washing.",
+    "right": true
+   },
+   "truth": "Hardly. The fabric resists creases."
+  },
+  {
+   "q": {
+    "en": "I sweat a lot. Which polo hides it?",
+    "th": "เหงื่อออกเยอะ โปโลตัวไหนซ่อนคราบเหงื่อได้"
+   },
+   "today": {
+    "answer": "The Perfect Polo Classic Collection. It is made to disguise sweat marks, and it is breathable and water-repellent.",
+    "right": true
+   },
+   "new": {
+    "answer": "The Perfect Polo, Classic (1,990). Its Sweat Delete fabric helps hide and hold back sweat marks on the outside; the Perfect Polo, Twin Tipped has it too.",
+    "right": true
+   },
+   "truth": "Perfect Polo Classic or Twin Tipped. SWEAT DELETE helps hide sweat marks."
+  },
+  {
+   "q": {
+    "en": "And which polo stops the smell?",
+    "th": "แล้วโปโลตัวไหนช่วยเรื่องกลิ่น"
+   },
+   "today": {
+    "answer": "The Minimal Polo. It has odour-reducing tape from Japan that inhibits bacteria and reduces the smell of sweat.",
+    "right": true
+   },
+   "new": {
+    "answer": "The Minimal Polo (999). It has an anti-odour patch under each arm that GQ says cuts sweat smell by up to 96%.",
+    "right": true
+   },
+   "truth": "Minimal Polo. It has a patch under each arm. GQ says up to 96% less sweat smell."
+  },
+  {
+   "q": {
+    "en": "How much cooler are the Cool Tech jeans?",
+    "th": "ยีนส์ Cool Tech เย็นลงแค่ไหน"
+   },
+   "today": {
+    "answer": "Up to 2 degrees cooler at the inner thigh, for the Cool Tech Jeans in Straight and Slim. The Boot Cut is also described as a cool jean, but without a figure.",
+    "right": true
+   },
+   "new": {
+    "answer": "Up to 2°C cooler, says GQ, and that is on the inner thigh, where the cooling zone sits. It is the same for the Straight, Slim and Boot Cut.",
+    "right": true
+   },
+   "truth": "Up to 2°C, on the inner thigh."
+  },
+  {
+   "q": {
+    "en": "What is the Cool Tech T-shirt made of?",
+    "th": "เสื้อยืด Cool Tech ทำจากผ้าอะไร"
+   },
+   "today": {
+    "answer": "Our product information doesn't give the fibre content of the Cool Tech+ T-shirt. It only says the fabric is soft and cools by up to 2 degrees all over.",
+    "right": false
+   },
+   "new": {
+    "answer": "The Cool Tech+ T-shirt, Regular or Oversized, is a cotton and polyester blend. The exact percentages are not given.",
+    "right": true
+   },
+   "truth": "A blend of cotton and polyester. GQ does not give the shares."
+  },
+  {
+   "q": {
+    "en": "I need a suit I can fly in. What do you have?",
+    "th": "อยากได้สูทที่ใส่ขึ้นเครื่องได้"
+   },
+   "today": {
+    "answer": "We don't list a ready-made suit, but the light, breathable Performance Blazer (3,790) and the Performance Pants (1,499) both come in Black, Midnight Blue and Stone Beige. The pants have extra crotch room; neither is specifically described as made for flying.",
+    "right": true
+   },
+   "new": {
+    "answer": "The Performance Blazer (3,790) with the matching Performance Pants (1,499), both in black, midnight blue or stone beige. You get four-way stretch, a mesh lining, a hidden phone pocket and a waistband that gives 2 inches.",
+    "right": true
+   },
+   "truth": "Performance Blazer with Performance Pants. Same three colours, both stretch."
+  },
+  {
+   "q": {
+    "en": "Which hoodie has a pillow?",
+    "th": "ฮู้ดตัวไหนมีหมอน"
+   },
+   "today": {
+    "answer": "I can't find a hoodie with a pillow in our product information. The GQ Travel Hoodie is our hoodie for travelling, but its description doesn't mention a pillow.",
+    "right": false
+   },
+   "new": {
+    "answer": "The GQ Travel Hoodie (1,990). It has a built-in inflatable neck pillow, an eye mask in the hood and seven pockets.",
+    "right": true
+   },
+   "truth": "Travel Hoodie. It also has an eye mask and 7 pockets."
+  },
+  {
+   "q": {
+    "en": "I am a big man. What is the largest polo?",
+    "th": "ผมตัวใหญ่ โปโลใหญ่สุดไซซ์อะไร"
+   },
+   "today": {
+    "answer": "The GQ Bear Size Polo goes up to 8XL. It comes in 3XL, 4XL, 6XL and 8XL, at 799.",
+    "right": true
+   },
+   "new": {
+    "answer": "The GQ Bear Size Polo goes up to 8XL; the sizes are 3XL, 4XL, 6XL and 8XL. It is cut for bigger men and keeps the stomach covered.",
+    "right": true
+   },
+   "truth": "GQ Bear Size Polo, up to 8XL."
+  },
+  {
+   "q": {
+    "en": "Do you have a running jacket against the sun?",
+    "th": "มีแจ็กเก็ตวิ่งกันแดดไหม"
+   },
+   "today": {
+    "answer": "Yes, the GQ Everyday MEN Running & Training UV Jacket. It blocks 99% of UV with a UPF50+ rating and costs 590.",
+    "right": true
+   },
+   "new": {
+    "answer": "Yes, the GQ Everyday Men Running & Training UV Jacket (590). GQ says it blocks up to 99% of UV, with UPF 50+, and it comes in M to 4XL.",
+    "right": true
+   },
+   "truth": "Yes, the UV Jacket. GQ says it blocks up to 99% of UV, UPF 50+."
+  },
+  {
+   "q": {
+    "en": "I run at five in the morning. What makes me visible?",
+    "th": "วิ่งตอนตีห้า ใส่อะไรให้คนเห็น"
+   },
+   "today": {
+    "answer": "The GQ Everyday Velo Tank (sleeveless, 199) and the Votex-T running shirt (299) both have reflective strips.",
+    "right": true
+   },
+   "new": {
+    "answer": "The Votex-T running tee (299) has reflective strips front and back, and the Lightning Shorts (229) have a reflective logo. Light still has to hit you, so pick a bright colour and a lit path.",
+    "right": true
+   },
+   "truth": "Votex-T or Velo Tank. Both have reflective strips front and back."
+  },
+  {
+   "q": {
+    "en": "Underwear for a long motorbike trip?",
+    "th": "กางเกงในสำหรับขี่มอเตอร์ไซค์ทางไกล"
+   },
+   "today": {
+    "answer": "I'd suggest the Cool Tech Extreme: its Air Mesh gives 5 times more ventilation and the legs resist rolling up. If chafing is your worry, the All-Day Secure has a support pouch that reduces it.",
+    "right": true
+   },
+   "new": {
+    "answer": "Cool Tech Extreme (599). It has airy mesh, a pouch that cuts rubbing and a longer leg that is hard to roll up.",
+    "right": true
+   },
+   "truth": "Cool Tech Extreme: 5 times more air and a longer leg that is hard to roll up."
+  },
+  {
+   "q": {
+    "en": "The chinos are too long. What can I do?",
+    "th": "ชิโนยาวไป ทำยังไงได้บ้าง"
+   },
+   "today": {
+    "answer": "If they are the Perfect Chino, any GQ store will shorten the legs for free. If you want a shorter cut from the start, look at the Perfect Ankle Chino.",
+    "right": true
+   },
+   "new": {
+    "answer": "GQ shops shorten the Perfect Chino for free, at every branch. If you like a shorter leg anyway, look at the Perfect Ankle Chino.",
+    "right": true
+   },
+   "truth": "GQ shops shorten Perfect Chino for free at every branch."
+  },
+  {
+   "q": {
+    "en": "Does my waistband keep the shirt tucked in?",
+    "th": "กางเกงตัวไหนชายเสื้อไม่หลุด"
+   },
+   "today": {
+    "answer": "Our product information doesn't mention a waistband that holds a shirt in place on any of our trousers, so I can't say that it does.",
+    "right": false
+   },
+   "new": {
+    "answer": "It does if you have Perfect Pants (Regular, Relaxed or Ankle), Perfect Pleated Pants or Perfect Ankle Chino: a grip strip inside the waistband helps hold the shirt. No such strip is listed for the full-length Perfect Chino.",
+    "right": true
+   },
+   "truth": "Perfect Pants do. NO-SLIP GRIP is a strip inside the waist."
+  },
+  {
+   "q": {
+    "en": "Is there a navy Perfect Shorts in 33/34?",
+    "th": "Perfect Shorts สีกรม 33/34 มีไหม"
+   },
+   "today": {
+    "answer": "We do make the Perfect Shorts in Navy 33/34, but that size is sold out at the moment.",
+    "right": true
+   },
+   "new": {
+    "answer": "No, navy Perfect Shorts in 33/34 are sold out. Only navy in 29/30 was still in stock when our list was made.",
+    "right": true
+   },
+   "truth": "No. Only navy in 29/30 was left when the shop was copied."
+  },
+  {
+   "q": {
+    "en": "Which jeans if I like a loose T-shirt?",
+    "th": "ชอบเสื้อตัวหลวม ใส่ยีนส์ทรงไหน"
+   },
+   "today": {
+    "answer": "Our product information doesn't say which jeans go best with a loose T-shirt. The Cool Tech Jeans come in Slim, Straight and Boot Cut, so it is down to your taste.",
+    "right": false
+   },
+   "new": {
+    "answer": "Cool Tech Jeans, Straight (2,990). A straight leg balances a loose top such as the Cool Tech+ Oversized T-Shirt, so you look relaxed, not borrowed.",
+    "right": true
+   },
+   "truth": "Cool Tech Jeans Straight. Keep the lower half straight under a wide top."
+  },
+  {
+   "q": {
+    "en": "New shoes always bite my heels. Socks?",
+    "th": "รองเท้าใหม่กัดส้นตลอด มีถุงเท้าแนะนำไหม"
+   },
+   "today": {
+    "answer": "The SMELLBLOCK Every Day Ankle socks. They have a soft strip behind the ankle to stop shoes from biting.",
+    "right": true
+   },
+   "new": {
+    "answer": "Yes, SMELLBLOCK Socks Every Day Ankle (269). They have a soft pad at the back of the ankle that helps against rubbing from new shoes.",
+    "right": true
+   },
+   "truth": "SMELLBLOCK Every Day Ankle. BLISTER GUARD is a soft pad behind the ankle."
+  },
+  {
+   "q": {
+    "en": "EU 44 shoes. Which size of ankle socks?",
+    "th": "ใส่รองเท้าเบอร์ 44 ถุงเท้าข้อสั้นไซซ์ไหน"
+   },
+   "today": {
+    "answer": "Size L in the SMELLBLOCK Every Day Ankle socks, which covers EU 44 to 46+.",
+    "right": true
+   },
+   "new": {
+    "answer": "Take L in the SMELLBLOCK Socks Every Day Ankle. L is for EU 44 and up; M stops at 43.",
+    "right": true
+   },
+   "truth": "L. It covers EU 44 and up."
+  },
+  {
+   "q": {
+    "en": "Are the scrubs a medical device?",
+    "th": "ชุดสครับเป็นเครื่องมือแพทย์ไหม"
+   },
+   "today": {
+    "answer": "Our product information doesn't say whether the GQ Pro Med scrubs are a medical device. It only describes them as scrubs with a water-repellent outside and a sweat-absorbing inside.",
+    "right": false
+   },
+   "new": {
+    "answer": "No. The GQ Pro Med scrubs are work clothing, and GQ itself says they are not a medical device.",
+    "right": true
+   },
+   "truth": "No. GQ prints that on the picture. They are work clothing."
+  },
+  {
+   "q": {
+    "en": "Can I swim in the Minimal Shorts?",
+    "th": "Minimal Shorts ใส่ว่ายน้ำได้ไหม"
+   },
+   "today": {
+    "answer": "Our product information doesn't say whether the Minimal Shorts are suitable for swimming. It only mentions their minimal style and a special drawcord lock that won't come off.",
+    "right": true
+   },
+   "new": {
+    "answer": "GQ does not say the Minimal Shorts are made for swimming, so I cannot promise it. Wear them to the beach, not into the sea.",
+    "right": true
+   },
+   "truth": "GQ does not say so. Treat them as casual shorts."
+  },
+  {
+   "q": {
+    "en": "One outfit for a client meeting at eleven, no tie?",
+    "th": "นัดลูกค้าสิบเอ็ดโมง ไม่ผูกไท ใส่อะไรดี"
+   },
+   "today": {
+    "answer": "Wear the GQWhite Shirt with Mandarin Collar, which needs no tie and resists wrinkles, with Perfect Pants Regular Fit in Navy and a Perfect Blazer Slim Fit in Midnight Blue (Light Navy). The blazer is water-repellent with 4-way stretch.",
+    "right": false
+   },
+   "new": {
+    "answer": "Wear the GQWhite Shirt, Mandarin Collar, which looks finished without a tie, with Perfect Pleated Pants and the Performance Blazer. Clean black GQ Everyday Sneakers finish it if the office is not too formal.",
+    "right": false
+   },
+   "truth": "Sky blue Oxford shirt, navy Perfect Chino, beige sneakers."
+  }
+ ]
+}

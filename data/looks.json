@@ -1,0 +1,1350 @@
+[
+ {
+  "id": "office-first-day",
+  "occasion": "office",
+  "room": "office",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gqwhite-shirt-collection",
+    "color": "White"
+   },
+   {
+    "slot": "outer",
+    "handle": "gq-perfect-blazer",
+    "color": "Light gray"
+   },
+   {
+    "slot": "bottom",
+    "handle": "gq-perfectpants",
+    "color": "Navy"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "First day",
+   "th": "วันแรกที่ทำงาน",
+   "ru": "Первый день",
+   "zh": "上班第一天"
+  },
+  "why": {
+   "en": "White next to navy is hard to get wrong. The pale jacket stops it from looking like a uniform.",
+   "th": "ขาวกับกรมท่าพลาดยากมาก เสื้อนอกสีอ่อนช่วยไม่ให้ดูเหมือนเครื่องแบบ",
+   "ru": "Белое с тёмно-синим трудно испортить. Светлый пиджак не даёт этому стать униформой.",
+   "zh": "白配藏青，很难出错。浅色外套让它不像制服。"
+  }
+ },
+ {
+  "id": "office-monday",
+  "occasion": "office",
+  "room": "office",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "minimal-polo",
+    "color": "Navy"
+   },
+   {
+    "slot": "bottom",
+    "handle": "perfect-chino-collection",
+    "color": "Beige"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Beige"
+   }
+  ],
+  "photo": "media/p/minimal-polo/18.webp",
+  "title": {
+   "en": "Monday, solved",
+   "th": "จันทร์นี้รอดแล้ว",
+   "ru": "Понедельник решён",
+   "zh": "周一，搞定"
+  },
+  "why": {
+   "en": "Dark on top, light below. Your eye reads it as effort, and it took you one minute.",
+   "th": "บนเข้ม ล่างอ่อน คนมองแล้วคิดว่าตั้งใจแต่ง ทั้งที่ใช้เวลานาทีเดียว",
+   "ru": "Тёмный верх, светлый низ. Выглядит как старание, а заняло минуту.",
+   "zh": "上深下浅，看着很用心，其实只花了一分钟。"
+  }
+ },
+ {
+  "id": "office-client",
+  "occasion": "office",
+  "room": "office",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gqoxford-shirt",
+    "color": "Sky blue"
+   },
+   {
+    "slot": "bottom",
+    "handle": "perfect-chino-collection",
+    "color": "Navy"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Beige"
+   }
+  ],
+  "title": {
+   "en": "Client at eleven",
+   "th": "ลูกค้านัดสิบเอ็ดโมง",
+   "ru": "Клиент в одиннадцать",
+   "zh": "十一点见客户"
+  },
+  "why": {
+   "en": "Blue on blue works when one is much darker. It says you are reliable without wearing a tie to say it.",
+   "th": "น้ำเงินคู่น้ำเงินใส่ได้ ถ้าตัวหนึ่งเข้มกว่าชัด ๆ ดูน่าเชื่อถือโดยไม่ต้องผูกไท",
+   "ru": "Синее с синим работает, если одно намного темнее. Надёжно и без галстука.",
+   "zh": "蓝配蓝没问题，只要一深一浅。不打领带也显得可靠。"
+  }
+ },
+ {
+  "id": "office-soft-suit",
+  "occasion": "office",
+  "room": "office",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "minimal-polo",
+    "color": "White"
+   },
+   {
+    "slot": "outer",
+    "handle": "performance-blazer-collection",
+    "color": "Stone beige"
+   },
+   {
+    "slot": "bottom",
+    "handle": "performance-pants",
+    "color": "Stone beige"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "The suit that sits down",
+   "th": "สูทที่นั่งสบาย",
+   "ru": "Костюм, в котором можно сидеть",
+   "zh": "能坐下的西装"
+  },
+  "why": {
+   "en": "One colour from shoulder to ankle makes you look taller. The polo stops it from looking like a wedding.",
+   "th": "สีเดียวตั้งแต่ไหล่ถึงข้อเท้าทำให้ดูสูงขึ้น ใส่โปโลข้างในจะได้ไม่เหมือนไปงานแต่ง",
+   "ru": "Один цвет от плеч до щиколоток делает выше. Поло не даёт выглядеть как на свадьбе.",
+   "zh": "从肩到脚一个颜色，显高。里面穿 Polo，就不像去婚礼。"
+  }
+ },
+ {
+  "id": "office-friday",
+  "occasion": "office",
+  "room": "office",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gq-perfectpolo-classic-collection",
+    "color": "Navy"
+   },
+   {
+    "slot": "bottom",
+    "handle": "perfect-pleated-pants",
+    "color": "Medium gray"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   }
+  ],
+  "photo": "media/p/gq-perfectpolo-classic-collection/13.webp",
+  "title": {
+   "en": "Friday with a review",
+   "th": "ศุกร์นี้มีประเมินงาน",
+   "ru": "Пятница с аттестацией",
+   "zh": "周五还有考核"
+  },
+  "why": {
+   "en": "The collar stands up, so the polo counts as a shirt. Gray pleats do the serious part for you.",
+   "th": "ปกตั้งสวยจนโปโลนับเป็นเชิ้ตได้ กางเกงจีบสีเทาทำหน้าที่จริงจังแทนคุณ",
+   "ru": "Воротник стоит, поэтому поло сойдёт за рубашку. Серьёзность берут на себя серые брюки.",
+   "zh": "领子立得住，Polo 就能当衬衫。灰色褶裤负责严肃。"
+  }
+ },
+ {
+  "id": "office-big-and-tidy",
+  "occasion": "office",
+  "room": "office",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gq-bear-size-polo",
+    "color": "White"
+   },
+   {
+    "slot": "bottom",
+    "handle": "bear-work-pants",
+    "color": "Navy"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   }
+  ],
+  "photo": "media/p/bear-work-pants/08.webp",
+  "title": {
+   "en": "Big, tidy, on time",
+   "th": "ตัวใหญ่ เนี้ยบ ตรงเวลา",
+   "ru": "Крупный, опрятный, вовремя",
+   "zh": "大个子，整洁，准时"
+  },
+  "why": {
+   "en": "Clean lines beat dark tents. White up top draws the eye to your face, which is where the talking happens.",
+   "th": "ทรงที่พอดีดีกว่าเสื้อดำตัวโคร่ง สีขาวด้านบนดึงสายตาไปที่หน้า ซึ่งเป็นจุดที่คุณคุยงาน",
+   "ru": "Чёткие линии лучше тёмного мешка. Белый верх ведёт взгляд к лицу, а говорите вы именно им.",
+   "zh": "利落的线条胜过黑色大帐篷。上身白色把目光引到脸上，说话的正是那里。"
+  }
+ },
+ {
+  "id": "evening-dinner",
+  "occasion": "evening",
+  "room": "evening",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "cool-tech-regular-t-shirt",
+    "color": "Black"
+   },
+   {
+    "slot": "outer",
+    "handle": "gq-perfect-blazer",
+    "color": "Midnight blue (light navy)"
+   },
+   {
+    "slot": "bottom",
+    "handle": "cool-tech-jeans-slim-fit",
+    "color": "Midnight black"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "Dinner, no tie",
+   "th": "ดินเนอร์ไม่ผูกไท",
+   "ru": "Ужин без галстука",
+   "zh": "不打领带的晚餐"
+  },
+  "why": {
+   "en": "Everything dark, only the jacket has a colour. In low light that is all anybody needs to see.",
+   "th": "เข้มทั้งตัว มีแค่เสื้อนอกที่มีสี ในร้านไฟสลัวคนเห็นแค่นี้ก็พอ",
+   "ru": "Всё тёмное, цвет только у пиджака. При слабом свете большего и не видно.",
+   "zh": "全身深色，只有外套带点颜色。灯光昏暗时，这就够了。"
+  }
+ },
+ {
+  "id": "evening-first-date",
+  "occasion": "evening",
+  "room": "evening",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "perfect-polo-twin-tipped",
+    "color": "Off white"
+   },
+   {
+    "slot": "bottom",
+    "handle": "perfect-pleated-pants",
+    "color": "Black"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-slip-on",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "First date",
+   "th": "เดตแรก",
+   "ru": "Первое свидание",
+   "zh": "第一次约会"
+  },
+  "why": {
+   "en": "Light near the face makes you look awake. The two lines on the collar say you thought about it, but not for long.",
+   "th": "สีอ่อนใกล้หน้าทำให้ดูสดชื่น เส้นสองเส้นที่ปกบอกว่าคุณตั้งใจ แต่ไม่ได้ตั้งใจนานเกินไป",
+   "ru": "Светлое у лица придаёт бодрый вид. Две линии на воротнике говорят: вы думали, но недолго.",
+   "zh": "脸旁边穿浅色，人显精神。领口两道线说明你想过，但没想太久。"
+  }
+ },
+ {
+  "id": "evening-beach-wedding",
+  "occasion": "evening",
+  "room": "evening",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gqwhite-mandarin-collar-shirt",
+    "color": "White"
+   },
+   {
+    "slot": "bottom",
+    "handle": "perfect-chino-collection",
+    "color": "Beige"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-slip-on",
+    "color": "White"
+   }
+  ],
+  "photo": "media/p/perfect-chino-collection/09.webp",
+  "title": {
+   "en": "Beach wedding",
+   "th": "งานแต่งริมทะเล",
+   "ru": "Свадьба на пляже",
+   "zh": "海边婚礼"
+  },
+  "why": {
+   "en": "No collar, so no tie question. White and sand belong at the sea, and slip-ons come off easily.",
+   "th": "ไม่มีปก ก็ไม่ต้องถามเรื่องไท ขาวกับสีทรายเข้ากับทะเล รองเท้าสวมถอดง่ายเวลาลงหาด",
+   "ru": "Нет воротника, нет вопроса о галстуке. Белый и песочный созданы для моря, а слипоны легко снять.",
+   "zh": "没有翻领，就没有领带的问题。白色配沙色最适合海边，一脚蹬也好脱。"
+  }
+ },
+ {
+  "id": "evening-late-bar",
+  "occasion": "evening",
+  "room": "evening",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "cool-tech-regular-t-shirt",
+    "color": "Red wine"
+   },
+   {
+    "slot": "outer",
+    "handle": "classic-blouson",
+    "color": "Black"
+   },
+   {
+    "slot": "bottom",
+    "handle": "cool-tech-jeans-slim-fit",
+    "color": "Midnight navy"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "One drink, they said",
+   "th": "เขาบอกว่าแก้วเดียว",
+   "ru": "Сказали: по одной",
+   "zh": "说好只喝一杯"
+  },
+  "why": {
+   "en": "Wine red under black is the easiest colour a man can wear at night. If you spill, it matches.",
+   "th": "แดงไวน์ใต้แจ็กเก็ตดำคือสีที่ใส่กลางคืนง่ายที่สุด ถ้าทำหกก็สีเดียวกันพอดี",
+   "ru": "Винный под чёрным: самый простой цвет для вечера. А если прольёте, будет в тон.",
+   "zh": "黑外套里的酒红，是男人晚上最好穿的颜色。洒了也同色。"
+  }
+ },
+ {
+  "id": "evening-suit-no-tie",
+  "occasion": "evening",
+  "room": "evening",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gq-perfectpolo-classic-collection",
+    "color": "White"
+   },
+   {
+    "slot": "outer",
+    "handle": "performance-blazer-collection",
+    "color": "Midnight blue"
+   },
+   {
+    "slot": "bottom",
+    "handle": "performance-pants",
+    "color": "Midnight blue"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   }
+  ],
+  "photo": "media/p/performance-blazer-collection/10.webp",
+  "title": {
+   "en": "A suit without the speech",
+   "th": "สูทแบบไม่ต้องขึ้นพูด",
+   "ru": "Костюм без речи",
+   "zh": "不用致辞的西装"
+  },
+  "why": {
+   "en": "Same blue top and bottom, so it is a suit. A white polo underneath, so you can still enjoy the party.",
+   "th": "น้ำเงินเดียวกันทั้งบนและล่างจึงเป็นสูท แต่ข้างในเป็นโปโลขาว คุณเลยยังสนุกกับงานได้",
+   "ru": "Синий сверху и снизу, значит костюм. Под ним белое поло, значит можно веселиться.",
+   "zh": "上下同一种蓝，就是西装。里面是白 Polo，所以还能好好玩。"
+  }
+ },
+ {
+  "id": "evening-black-shirt",
+  "occasion": "evening",
+  "room": "evening",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gqwhite-shirt-collection",
+    "color": "Black"
+   },
+   {
+    "slot": "bottom",
+    "handle": "gq-perfectpants",
+    "color": "Light gray"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "Black shirt, good table",
+   "th": "เชิ้ตดำ โต๊ะดี",
+   "ru": "Чёрная рубашка, хороший столик",
+   "zh": "黑衬衫，好位子"
+  },
+  "why": {
+   "en": "A black shirt with black trousers is a waiter. With light gray it is a guest.",
+   "th": "เชิ้ตดำกับกางเกงดำคือพนักงานเสิร์ฟ เชิ้ตดำกับกางเกงเทาอ่อนคือแขก",
+   "ru": "Чёрная рубашка с чёрными брюками: официант. Со светло-серыми: гость.",
+   "zh": "黑衬衫配黑裤子是服务员，配浅灰裤子是客人。"
+  }
+ },
+ {
+  "id": "run-before-sunrise",
+  "occasion": "run",
+  "room": "run",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gq-everyday-running-training-votex-t",
+    "color": "Bright white"
+   },
+   {
+    "slot": "bottom",
+    "handle": "gq-everyday-running-training-lightning-shorts",
+    "color": "Black"
+   },
+   {
+    "slot": "accessory",
+    "handle": "smellblock-socks-every-day-ankle-collection",
+    "color": "White"
+   }
+  ],
+  "title": {
+   "en": "Before sunrise",
+   "th": "ก่อนฟ้าสาง",
+   "ru": "До рассвета",
+   "zh": "日出之前"
+  },
+  "why": {
+   "en": "White is the colour a driver sees first. The strips front and back do the rest.",
+   "th": "สีขาวคือสีที่คนขับรถเห็นก่อน แถบสะท้อนแสงหน้าและหลังช่วยที่เหลือ",
+   "ru": "Белое водитель замечает первым. Полосы спереди и сзади сделают остальное.",
+   "zh": "白色最先被司机看到，前后反光条负责剩下的。"
+  }
+ },
+ {
+  "id": "run-hot-evening",
+  "occasion": "run",
+  "room": "run",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gq-everyday-running-training-velo-tank",
+    "color": "Black"
+   },
+   {
+    "slot": "bottom",
+    "handle": "gq-everyday-running-training-lightning-shorts",
+    "color": "Sage green"
+   },
+   {
+    "slot": "accessory",
+    "handle": "smellblock-socks-every-day-ankle-collection",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "Still 33 degrees",
+   "th": "หกโมงเย็นยังสามสิบสามองศา",
+   "ru": "Всё ещё 33 градуса",
+   "zh": "还有 33 度"
+  },
+  "why": {
+   "en": "Fewer sleeves, more air. Soft green keeps the black from looking like a gym uniform.",
+   "th": "แขนน้อยลง ลมมากขึ้น เขียวอ่อนช่วยให้สีดำไม่เหมือนชุดยิม",
+   "ru": "Меньше рукавов, больше воздуха. Мягкий зелёный не даёт чёрному стать формой спортзала.",
+   "zh": "少一点袖子，多一点风。柔和的绿色让黑色不像健身房制服。"
+  }
+ },
+ {
+  "id": "run-lumphini-loop",
+  "occasion": "run",
+  "room": "run",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gq-everyday-running-training-votex-t",
+    "color": "Sky blue"
+   },
+   {
+    "slot": "bottom",
+    "handle": "gq-everyday-running-training-lightning-shorts",
+    "color": "Marine navy"
+   },
+   {
+    "slot": "accessory",
+    "handle": "smellblock-socks-every-day-ankle-collection",
+    "color": "White"
+   }
+  ],
+  "title": {
+   "en": "One lap of Lumphini",
+   "th": "สวนลุมฯ หนึ่งรอบ",
+   "ru": "Круг по Лумпини",
+   "zh": "是乐园跑一圈"
+  },
+  "why": {
+   "en": "Two blues from the same family. Navy hides sweat where nobody wants to see it.",
+   "th": "น้ำเงินสองเฉดจากครอบครัวเดียวกัน สีกรมช่วยซ่อนเหงื่อในจุดที่ไม่มีใครอยากเห็น",
+   "ru": "Два синих из одной семьи. Тёмный прячет пот там, где его не хотят видеть.",
+   "zh": "两种蓝，同一家族。藏青把汗藏在没人想看的地方。"
+  }
+ },
+ {
+  "id": "run-noon-sun",
+  "occasion": "run",
+  "room": "run",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gq-everyday-running-training-votex-t",
+    "color": "Black"
+   },
+   {
+    "slot": "outer",
+    "handle": "gq-everyday-running-training-uv-jacket-esuue-aecchkhektkan-uv-99-upf50",
+    "color": "Teal"
+   },
+   {
+    "slot": "bottom",
+    "handle": "gq-everyday-running-training-lightning-shorts",
+    "color": "Steel gray"
+   },
+   {
+    "slot": "accessory",
+    "handle": "smellblock-socks-every-day-ankle-collection",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "Mad dogs and you",
+   "th": "เที่ยงวันกับคุณคนเดียว",
+   "ru": "Полдень и вы",
+   "zh": "正午，只有你在跑"
+  },
+  "why": {
+   "en": "If you must run at noon, cover your arms. Teal over black looks planned, which running at noon is not.",
+   "th": "ถ้าจะวิ่งตอนเที่ยงจริง ๆ ก็คลุมแขนไว้ เขียวอมฟ้าทับดำดูเหมือนวางแผนมา ทั้งที่การวิ่งตอนเที่ยงไม่ใช่แผนที่ดี",
+   "ru": "Если бежать в полдень, закройте руки. Бирюзовый с чёрным выглядит как план, в отличие от самой затеи.",
+   "zh": "非要正午跑，就把手臂遮住。青色配黑看起来像有计划，虽然正午跑步不算。"
+  }
+ },
+ {
+  "id": "run-race-day",
+  "occasion": "run",
+  "room": "run",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gq-everyday-running-training-votex-t",
+    "color": "Red"
+   },
+   {
+    "slot": "bottom",
+    "handle": "gq-everyday-running-training-lightning-shorts",
+    "color": "Black"
+   },
+   {
+    "slot": "accessory",
+    "handle": "smellblock-socks-every-day-ankle-collection",
+    "color": "White stripe"
+   }
+  ],
+  "title": {
+   "en": "Race day",
+   "th": "วันแข่ง",
+   "ru": "День забега",
+   "zh": "比赛日"
+  },
+  "why": {
+   "en": "One loud colour, and everything else stays quiet. Your family can find you in the crowd.",
+   "th": "สีแรงแค่ชิ้นเดียว ที่เหลือเงียบไว้ ครอบครัวจะได้หาคุณเจอในฝูงชน",
+   "ru": "Один яркий цвет, остальное молчит. Семья найдёт вас в толпе.",
+   "zh": "只要一个亮色，其他都安静。家人能在人群里找到你。"
+  }
+ },
+ {
+  "id": "run-easy-walk",
+  "occasion": "run",
+  "room": "run",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gq-everyday-sport-polo-classic",
+    "color": "Midnight blue"
+   },
+   {
+    "slot": "bottom",
+    "handle": "gq-everyday-sport-short-collection",
+    "color": "Gray"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   },
+   {
+    "slot": "accessory",
+    "handle": "smellblock-socks-every-day-ankle-collection",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "It counts as cardio",
+   "th": "เดินก็นับเป็นคาร์ดิโอ",
+   "ru": "Это тоже кардио",
+   "zh": "散步也算有氧"
+  },
+  "why": {
+   "en": "For a walk that may end in breakfast. The collar makes you decent for the café.",
+   "th": "สำหรับการเดินที่อาจจบด้วยอาหารเช้า มีปกไว้ เข้าคาเฟ่ก็ดูดี",
+   "ru": "Для прогулки, которая может закончиться завтраком. С воротником пустят и в кафе.",
+   "zh": "适合可能以早餐收尾的散步。有领子，进咖啡馆也体面。"
+  }
+ },
+ {
+  "id": "ride-green-bomber",
+  "occasion": "ride",
+  "room": "trip",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "cool-tech-regular-t-shirt",
+    "color": "Black"
+   },
+   {
+    "slot": "outer",
+    "handle": "minimal-bomber-jacket",
+    "color": "Green"
+   },
+   {
+    "slot": "bottom",
+    "handle": "cool-tech-jeans-straight",
+    "color": "Retro blue"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "Across town",
+   "th": "ข้ามเมือง",
+   "ru": "Через весь город",
+   "zh": "穿过全城"
+  },
+  "why": {
+   "en": "Green and blue denim are old friends. Black at the top and bottom holds them together.",
+   "th": "เขียวกับยีนส์เป็นเพื่อนเก่ากัน สีดำหัวท้ายช่วยผูกทุกอย่างไว้ด้วยกัน",
+   "ru": "Зелёный и синий деним: старые друзья. Чёрный сверху и снизу держит их вместе.",
+   "zh": "绿色和牛仔蓝是老朋友，上下的黑色把它们收在一起。"
+  }
+ },
+ {
+  "id": "ride-sunny-commute",
+  "occasion": "ride",
+  "room": "trip",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "minimal-polo",
+    "color": "White"
+   },
+   {
+    "slot": "outer",
+    "handle": "gq-everyday-running-training-uv-jacket-esuue-aecchkhektkan-uv-99-upf50",
+    "color": "Navy"
+   },
+   {
+    "slot": "bottom",
+    "handle": "cool-tech-jeans-straight",
+    "color": "Midnight blue"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Beige"
+   }
+  ],
+  "title": {
+   "en": "Sun on the arms",
+   "th": "แดดเลียแขน",
+   "ru": "Солнце на руках",
+   "zh": "手臂晒太阳"
+  },
+  "why": {
+   "en": "The jacket takes the sun, the polo takes the meeting. Take one off at the lift and you are dressed.",
+   "th": "แจ็กเก็ตรับแดด โปโลรับแขก ถอดตัวนอกหน้าลิฟต์ก็พร้อมทำงาน",
+   "ru": "Куртка для солнца, поло для совещания. Сняли одно у лифта, и вы одеты.",
+   "zh": "外套挡太阳，Polo 去开会。电梯口脱一件，就穿好了。"
+  }
+ },
+ {
+  "id": "ride-night-air",
+  "occasion": "ride",
+  "room": "trip",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "cool-tech-oversized-t-shirt",
+    "color": "Sand"
+   },
+   {
+    "slot": "outer",
+    "handle": "classic-blouson",
+    "color": "Navy"
+   },
+   {
+    "slot": "bottom",
+    "handle": "cool-tech-jeans-straight",
+    "color": "Super black"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "Night air",
+   "th": "ลมกลางคืน",
+   "ru": "Ночной воздух",
+   "zh": "夜风"
+  },
+  "why": {
+   "en": "A pale tee inside a dark jacket gives you a line down the middle. It makes everybody look slimmer.",
+   "th": "เสื้ออ่อนในแจ็กเก็ตเข้มสร้างเส้นตรงกลางตัว ใครใส่ก็ดูผอมลง",
+   "ru": "Светлая футболка в тёмной куртке даёт линию посередине. Она стройнит любого.",
+   "zh": "深色外套里露一条浅色，中间一道竖线，谁穿都显瘦。"
+  }
+ },
+ {
+  "id": "ride-stone-hoodie",
+  "occasion": "ride",
+  "room": "trip",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "cool-tech-regular-t-shirt",
+    "color": "Black"
+   },
+   {
+    "slot": "outer",
+    "handle": "minimal-hoodie",
+    "color": "Stone beige"
+   },
+   {
+    "slot": "bottom",
+    "handle": "performance-pants",
+    "color": "Black"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "Seen in traffic",
+   "th": "รถติดก็ยังเห็น",
+   "ru": "Заметен в пробке",
+   "zh": "车流里看得见"
+  },
+  "why": {
+   "en": "Drivers notice light colours, so put yours on top. Stretch trousers do the leg over the seat.",
+   "th": "คนขับเห็นสีอ่อนง่ายกว่า เอาไว้ข้างบน กางเกงยืดช่วยตอนก้าวขึ้นเบาะ",
+   "ru": "Водители замечают светлое, поэтому оно сверху. Эластичные брюки помогут перекинуть ногу.",
+   "zh": "司机更容易看到浅色，所以放上身。弹力裤负责跨上座位。"
+  }
+ },
+ {
+  "id": "ride-office-run",
+  "occasion": "ride",
+  "room": "trip",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gq-everyday-sport-polo-classic",
+    "color": "Black"
+   },
+   {
+    "slot": "outer",
+    "handle": "gq-everyday-running-training-uv-jacket-esuue-aecchkhektkan-uv-99-upf50",
+    "color": "Teal"
+   },
+   {
+    "slot": "bottom",
+    "handle": "perfect-chino-collection",
+    "color": "Dark gray"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "The nine o'clock squeeze",
+   "th": "เก้าโมงซอกแซก",
+   "ru": "Девять утра, между машин",
+   "zh": "九点钟，车缝里"
+  },
+  "why": {
+   "en": "Black and gray hide the road. One cool colour on top makes it look like a choice.",
+   "th": "ดำกับเทาช่วยซ่อนฝุ่นถนน ใส่สีเย็นทับอีกตัวจะดูตั้งใจ",
+   "ru": "Чёрный и серый прячут дорожную пыль. Один холодный цвет сверху, и это уже стиль.",
+   "zh": "黑和灰藏得住路上的灰，上面加一个冷色，就像是特意搭的。"
+  }
+ },
+ {
+  "id": "ride-sunday",
+  "occasion": "ride",
+  "room": "trip",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "minimal-polo",
+    "color": "Midnight blue"
+   },
+   {
+    "slot": "outer",
+    "handle": "minimal-bomber-jacket",
+    "color": "Beige"
+   },
+   {
+    "slot": "bottom",
+    "handle": "cool-tech-jeans-slim-fit",
+    "color": "Midnight navy"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Beige"
+   }
+  ],
+  "photo": "media/p/minimal-bomber-jacket/16.webp",
+  "title": {
+   "en": "Sunday, no destination",
+   "th": "วันอาทิตย์ ไม่มีจุดหมาย",
+   "ru": "Воскресенье без цели",
+   "zh": "周日，没有目的地"
+  },
+  "why": {
+   "en": "Beige on top and beige on the feet. When two things match, people stop looking for mistakes.",
+   "th": "เบจข้างบน เบจที่เท้า พอมีสองอย่างเข้ากัน คนก็เลิกจับผิด",
+   "ru": "Бежевый сверху и на ногах. Когда две вещи совпали, ошибок уже не ищут.",
+   "zh": "上身米色，脚上米色。有两样呼应，别人就不挑错了。"
+  }
+ },
+ {
+  "id": "weekend-market",
+  "occasion": "weekend",
+  "room": "weekend",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "cool-tech-oversized-t-shirt",
+    "color": "Sand"
+   },
+   {
+    "slot": "bottom",
+    "handle": "minimal-shorts",
+    "color": "Green"
+   },
+   {
+    "slot": "shoes",
+    "handle": "everyday-fomo-twinlock-sandals",
+    "color": "White"
+   }
+  ],
+  "title": {
+   "en": "Market, then nap",
+   "th": "ตลาด แล้วงีบ",
+   "ru": "Рынок, потом сон",
+   "zh": "逛市场，然后睡觉"
+  },
+  "why": {
+   "en": "Sand, green and white are the colours of a holiday. Wear a loose top with shorts that end above the knee.",
+   "th": "ทราย เขียว ขาว คือสีของวันหยุด เสื้อหลวมใส่กับขาสั้นที่จบเหนือเข่า",
+   "ru": "Песочный, зелёный и белый: цвета отпуска. К свободному верху нужны шорты выше колена.",
+   "zh": "沙色、绿色、白色，就是假期的颜色。上身宽松，短裤到膝上。"
+  }
+ },
+ {
+  "id": "weekend-brunch-stripe",
+  "occasion": "weekend",
+  "room": "weekend",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "minimal-polo-stripe",
+    "color": "Bold navy stripe"
+   },
+   {
+    "slot": "bottom",
+    "handle": "perfect-chino-collection",
+    "color": "White"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-slip-on",
+    "color": "Charcoal gray"
+   }
+  ],
+  "title": {
+   "en": "Brunch with parents",
+   "th": "บรันช์กับพ่อแม่",
+   "ru": "Бранч с родителями",
+   "zh": "和爸妈吃早午餐"
+  },
+  "why": {
+   "en": "Stripes on one half, nothing on the other. White trousers are brave, but these rinse clean.",
+   "th": "ลายแค่ครึ่งเดียว อีกครึ่งเรียบไว้ กางเกงขาวต้องใจกล้า แต่ตัวนี้ล้างคราบออกง่าย",
+   "ru": "Полоска на одной половине, на другой ничего. Белые брюки: смело, но эти легко отмыть.",
+   "zh": "一半条纹，一半留白。白裤子要勇气，不过这条好洗。"
+  }
+ },
+ {
+  "id": "weekend-wine-denim",
+  "occasion": "weekend",
+  "room": "weekend",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "cool-tech-regular-t-shirt",
+    "color": "Red wine"
+   },
+   {
+    "slot": "bottom",
+    "handle": "cool-tech-jeans-straight",
+    "color": "Retro blue"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Beige"
+   }
+  ],
+  "title": {
+   "en": "Nothing planned",
+   "th": "ไม่มีแผน",
+   "ru": "Без планов",
+   "zh": "没有安排"
+  },
+  "why": {
+   "en": "Jeans and a T-shirt, but not the black one again. Wine red works on almost every skin tone.",
+   "th": "ยีนส์กับเสื้อยืด แต่ไม่ใช่สีดำอีกแล้ว แดงไวน์เข้ากับเกือบทุกสีผิว",
+   "ru": "Джинсы и футболка, но не снова чёрная. Винный идёт почти всем.",
+   "zh": "牛仔裤配 T 恤，但别又是黑色。酒红几乎适合所有肤色。"
+  }
+ },
+ {
+  "id": "weekend-sofa-set",
+  "occasion": "weekend",
+  "room": "weekend",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "cool-tech-regular-t-shirt",
+    "color": "Black"
+   },
+   {
+    "slot": "outer",
+    "handle": "minimal-hoodie",
+    "color": "Red wine"
+   },
+   {
+    "slot": "bottom",
+    "handle": "minimal-sweatpants",
+    "color": "Red wine"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-slip-on",
+    "color": "White"
+   }
+  ],
+  "photo": "media/p/minimal-sweatpants/01.webp",
+  "title": {
+   "en": "Matching set",
+   "th": "ใส่เป็นเซ็ต",
+   "ru": "Комплект",
+   "zh": "成套出门"
+  },
+  "why": {
+   "en": "Top and bottom in one colour is a decision. Two different grays is laundry day.",
+   "th": "บนล่างสีเดียวกันคือความตั้งใจ เทาคนละเฉดคือวันซักผ้า",
+   "ru": "Верх и низ одного цвета: это решение. Два разных серых: день стирки.",
+   "zh": "上下一个颜色叫选择，两种不同的灰叫洗衣日。"
+  }
+ },
+ {
+  "id": "weekend-oxford-shorts",
+  "occasion": "weekend",
+  "room": "weekend",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "gqoxford-shirt",
+    "color": "White"
+   },
+   {
+    "slot": "bottom",
+    "handle": "minimal-shorts",
+    "color": "Navy"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-slip-on",
+    "color": "White"
+   }
+  ],
+  "title": {
+   "en": "Shorts, but polite",
+   "th": "ขาสั้นแบบมีมารยาท",
+   "ru": "Шорты, но вежливо",
+   "zh": "有礼貌的短裤"
+  },
+  "why": {
+   "en": "A real shirt makes shorts look planned. Roll the sleeves twice and leave the hem out.",
+   "th": "เชิ้ตจริง ๆ ทำให้ขาสั้นดูตั้งใจ พับแขนสองทบ แล้วปล่อยชาย",
+   "ru": "С настоящей рубашкой шорты выглядят продуманно. Закатайте рукава дважды и не заправляйте.",
+   "zh": "正经衬衫让短裤显得有打算。袖子卷两下，下摆放外面。"
+  }
+ },
+ {
+  "id": "weekend-green-polo",
+  "occasion": "weekend",
+  "room": "weekend",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "minimal-polo",
+    "color": "Deep green"
+   },
+   {
+    "slot": "bottom",
+    "handle": "perfect-chino-collection",
+    "color": "Beige"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Beige"
+   }
+  ],
+  "title": {
+   "en": "Khao Yai lunch",
+   "th": "มื้อเที่ยงที่เขาใหญ่",
+   "ru": "Обед в Кхао Яй",
+   "zh": "考艾山的午餐"
+  },
+  "why": {
+   "en": "Dark green is navy for people who are bored of navy. It loves beige.",
+   "th": "เขียวเข้มคือกรมท่าของคนที่เบื่อกรมท่า และเข้ากับเบจมาก",
+   "ru": "Тёмно-зелёный: это синий для тех, кому надоел синий. Он любит беж.",
+   "zh": "深绿是给厌倦藏青的人准备的藏青，和米色最配。"
+  }
+ },
+ {
+  "id": "trip-red-eye",
+  "occasion": "trip",
+  "room": "trip",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "cool-tech-regular-t-shirt",
+    "color": "Black"
+   },
+   {
+    "slot": "outer",
+    "handle": "travel-hoodie",
+    "color": "Black"
+   },
+   {
+    "slot": "bottom",
+    "handle": "performance-pants",
+    "color": "Stone beige"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-slip-on",
+    "color": "Black"
+   },
+   {
+    "slot": "accessory",
+    "handle": "gq-everyday-mini-crossbody-bag",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "The red-eye",
+   "th": "ไฟลต์ดึก",
+   "ru": "Ночной рейс",
+   "zh": "红眼航班"
+  },
+  "why": {
+   "en": "The pillow is in the hoodie and the shoes slip off at security. Light trousers stop it from being pyjamas.",
+   "th": "หมอนอยู่ในเสื้อ รองเท้าถอดง่ายตอนตรวจ กางเกงสีอ่อนช่วยให้ไม่เหมือนชุดนอน",
+   "ru": "Подушка в худи, обувь легко снять на досмотре. Светлые брюки не дают стать пижамой.",
+   "zh": "枕头在卫衣里，安检脱鞋也方便。浅色裤子让它不像睡衣。"
+  }
+ },
+ {
+  "id": "trip-island",
+  "occasion": "trip",
+  "room": "trip",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "minimal-polo",
+    "color": "Heather sand"
+   },
+   {
+    "slot": "bottom",
+    "handle": "minimal-shorts",
+    "color": "Navy"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-slip-on",
+    "color": "White"
+   },
+   {
+    "slot": "accessory",
+    "handle": "gq-everyday-mini-crossbody-bag",
+    "color": "Khaki"
+   }
+  ],
+  "photo": "media/p/minimal-shorts/07.webp",
+  "title": {
+   "en": "Ferry to the island",
+   "th": "เรือไปเกาะ",
+   "ru": "Паром на остров",
+   "zh": "去岛上的船"
+  },
+  "why": {
+   "en": "Sand on top, sea below. The polo dries on a balcony without smelling like one.",
+   "th": "บนสีทราย ล่างสีทะเล โปโลตากระเบียงได้ ไม่เหม็นอับ",
+   "ru": "Сверху песок, снизу море. Поло сохнет на балконе без затхлости.",
+   "zh": "上身是沙，下身是海。Polo 晾在阳台上，也没有霉味。"
+  }
+ },
+ {
+  "id": "trip-tokyo",
+  "occasion": "trip",
+  "room": "trip",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "cool-tech-oversized-t-shirt",
+    "color": "Steel gray"
+   },
+   {
+    "slot": "outer",
+    "handle": "minimal-bomber-jacket",
+    "color": "Black"
+   },
+   {
+    "slot": "bottom",
+    "handle": "cool-tech-jeans-straight",
+    "color": "Super black"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   },
+   {
+    "slot": "accessory",
+    "handle": "gq-everyday-mini-crossbody-bag",
+    "color": "Gray"
+   }
+  ],
+  "title": {
+   "en": "Tokyo, 20,000 steps",
+   "th": "โตเกียว สองหมื่นก้าว",
+   "ru": "Токио, 20 000 шагов",
+   "zh": "东京，两万步"
+  },
+  "why": {
+   "en": "Black and gray, because you will be in every photo. A wide tee under a short jacket is the whole trick.",
+   "th": "ดำกับเทา เพราะคุณจะอยู่ในทุกรูป เสื้อกว้างใต้แจ็กเก็ตตัวสั้นคือเคล็ดลับทั้งหมด",
+   "ru": "Чёрное и серое: вы будете на каждом фото. Весь секрет: широкая футболка под короткой курткой.",
+   "zh": "黑和灰，因为每张照片都有你。宽 T 恤配短外套，就这个诀窍。"
+  }
+ },
+ {
+  "id": "trip-seaside-lunch",
+  "occasion": "trip",
+  "room": "trip",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "minimal-polo-stripe",
+    "color": "Mint micro stripe"
+   },
+   {
+    "slot": "bottom",
+    "handle": "perfect-chino-ankle-pants",
+    "color": "White"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-slip-on",
+    "color": "White"
+   },
+   {
+    "slot": "accessory",
+    "handle": "minimal-cap",
+    "color": "Okinawa"
+   }
+  ],
+  "title": {
+   "en": "Lunch by the sea",
+   "th": "มื้อเที่ยงริมทะเล",
+   "ru": "Обед у моря",
+   "zh": "海边午餐"
+  },
+  "why": {
+   "en": "Mint and white look cold, even when you are not. The short hem stays out of the sand.",
+   "th": "มินต์กับขาวดูเย็น แม้ตัวคุณจะร้อน ขากางเกงสั้นไม่ลากทราย",
+   "ru": "Мятный с белым выглядит прохладно, даже если вам жарко. Короткий низ не метёт песок.",
+   "zh": "薄荷绿配白，看着就凉。裤脚短，不会拖到沙子。"
+  }
+ },
+ {
+  "id": "trip-business",
+  "occasion": "trip",
+  "room": "trip",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "minimal-polo",
+    "color": "White"
+   },
+   {
+    "slot": "outer",
+    "handle": "performance-blazer-collection",
+    "color": "Black"
+   },
+   {
+    "slot": "bottom",
+    "handle": "performance-pants",
+    "color": "Black"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-sneakers",
+    "color": "Black"
+   }
+  ],
+  "photo": "media/p/performance-blazer-collection/06.webp",
+  "title": {
+   "en": "Land at nine, meet at ten",
+   "th": "ลงเครื่องเก้าโมง ประชุมสิบโมง",
+   "ru": "Посадка в девять, встреча в десять",
+   "zh": "九点落地，十点开会"
+  },
+  "why": {
+   "en": "A suit that folds into the flight with you. White near the face hides how little you slept.",
+   "th": "สูทที่นั่งเครื่องไปกับคุณได้ สีขาวใกล้หน้าช่วยซ่อนว่านอนน้อยแค่ไหน",
+   "ru": "Костюм, который переживёт перелёт. Белое у лица скрывает, как мало вы спали.",
+   "zh": "能陪你坐飞机的西装。脸旁的白色藏住你没睡好。"
+  }
+ },
+ {
+  "id": "trip-cold-country",
+  "occasion": "trip",
+  "room": "trip",
+  "items": [
+   {
+    "slot": "top",
+    "handle": "cool-tech-regular-t-shirt",
+    "color": "Black"
+   },
+   {
+    "slot": "outer",
+    "handle": "travel-hoodie",
+    "color": "Off white"
+   },
+   {
+    "slot": "bottom",
+    "handle": "perfect-chino-ankle-pants",
+    "color": "Dark gray"
+   },
+   {
+    "slot": "shoes",
+    "handle": "gq-everyday-slip-on",
+    "color": "Charcoal gray"
+   },
+   {
+    "slot": "accessory",
+    "handle": "gq-everyday-mini-crossbody-bag",
+    "color": "Black"
+   }
+  ],
+  "title": {
+   "en": "Air-con all the way",
+   "th": "แอร์หนาวตลอดทาง",
+   "ru": "Кондиционер всю дорогу",
+   "zh": "一路冷气"
+  },
+  "why": {
+   "en": "Off-white up top, grays below. You can sleep in it and still be let into the hotel.",
+   "th": "ขาวนวลข้างบน เทาข้างล่าง หลับทั้งชุดได้ แต่โรงแรมก็ยังให้เข้า",
+   "ru": "Молочный сверху, серое снизу. В этом можно спать, и в отель всё равно пустят.",
+   "zh": "上身米白，下身灰色。穿着能睡，酒店也照样让进。"
+  }
+ }
+]

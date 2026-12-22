@@ -1,0 +1,57 @@
+{
+ "hides": [
+  "torso",
+  "upperarms",
+  "forearms"
+ ],
+ "pieces": [
+  "Left front",
+  "Right front",
+  "Back",
+  "Hem rib",
+  "Left sleeve",
+  "Left cuff",
+  "Right sleeve",
+  "Right cuff",
+  "Left hood",
+  "Right hood",
+  "Left zip",
+  "Left pocket",
+  "Left eyelet",
+  "Left cord",
+  "Left cord tip",
+  "Right zip",
+  "Right pocket",
+  "Right eyelet",
+  "Right cord",
+  "Right cord tip",
+  "Zip slider",
+  "Zip pull"
+ ],
+ "baseRoom": {
+  "chest": 21.9
+ },
+ "room": {
+  "snug": 13.4,
+  "base": 21.9,
+  "loose": 32.1
+ },
+ "finished": {
+  "chest": 118.0,
+  "waist": 115.0,
+  "length": 67.5,
+  "shoulder": 49.0,
+  "sleeve": 54.5
+ },
+ "size": "M",
+ "drapedAt": {
+  "upperArmFromVertical": 15
+ },
+ "atlas": 1.5395,
+ "handles": [
+  "hem",
+  "hood",
+  "zip",
+  "sleeve"
+ ]
+}

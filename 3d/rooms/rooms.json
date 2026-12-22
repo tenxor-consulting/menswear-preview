@@ -1,0 +1,332 @@
+{
+ "fitting": {
+  "glb": "3d/rooms/fitting.glb",
+  "lightmap": "3d/rooms/fitting-lm.webp",
+  "lightmapNight": "3d/rooms/fitting-night-lm.webp",
+  "lightmapSmall": "3d/rooms/fitting-lm-2k.webp",
+  "lightmapNightSmall": "3d/rooms/fitting-night-lm-2k.webp",
+  "lightmapIntensity": 4.0,
+  "env": "3d/rooms/fitting-env.webp",
+  "envNight": "3d/rooms/fitting-night-env.webp",
+  "envEncoding": "rgbm8",
+  "background": "#15110d",
+  "fog": null,
+  "exposure": 1.0,
+  "key": {
+   "dir": [
+    0.46,
+    0.66,
+    0.6
+   ],
+   "color": "#fff0dd",
+   "intensity": 4.4
+  },
+  "fill": {
+   "color": "#b9a48c",
+   "intensity": 0.55
+  },
+  "camera": {
+   "full": {
+    "pos": [
+     0,
+     1.2,
+     4.6
+    ],
+    "look": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 28
+   },
+   "phone": {
+    "pos": [
+     0,
+     1.15,
+     5.6
+    ],
+    "look": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 30
+   }
+  }
+ },
+ "evening": {
+  "glb": "3d/rooms/evening.glb",
+  "lightmap": "3d/rooms/evening-lm.webp",
+  "lightmapNight": null,
+  "lightmapSmall": "3d/rooms/evening-lm-2k.webp",
+  "lightmapNightSmall": null,
+  "lightmapIntensity": 4.0,
+  "env": "3d/rooms/evening-env.webp",
+  "envNight": null,
+  "envEncoding": "rgbm8",
+  "background": "#0e1a2e",
+  "fog": null,
+  "exposure": 1.0,
+  "key": {
+   "dir": [
+    -0.55,
+    0.58,
+    0.6
+   ],
+   "color": "#ffddb4",
+   "intensity": 5.0
+  },
+  "fill": {
+   "color": "#6f8fc4",
+   "intensity": 0.7
+  },
+  "camera": {
+   "full": {
+    "pos": [
+     0,
+     1.2,
+     4.6
+    ],
+    "look": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 28
+   },
+   "phone": {
+    "pos": [
+     0,
+     1.15,
+     5.6
+    ],
+    "look": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 30
+   }
+  }
+ },
+ "office": {
+  "glb": "3d/rooms/office.glb",
+  "lightmap": "3d/rooms/office-lm.webp",
+  "lightmapNight": null,
+  "lightmapSmall": "3d/rooms/office-lm-2k.webp",
+  "lightmapNightSmall": null,
+  "lightmapIntensity": 4.0,
+  "env": "3d/rooms/office-env.webp",
+  "envNight": null,
+  "envEncoding": "rgbm8",
+  "background": "#c9d3d8",
+  "fog": null,
+  "exposure": 1.0,
+  "key": {
+   "dir": [
+    -0.78,
+    0.5,
+    0.38
+   ],
+   "color": "#fff1df",
+   "intensity": 2.4
+  },
+  "fill": {
+   "color": "#c4d4e2",
+   "intensity": 0.8
+  },
+  "camera": {
+   "full": {
+    "pos": [
+     0,
+     1.2,
+     4.6
+    ],
+    "look": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 28
+   },
+   "phone": {
+    "pos": [
+     0,
+     1.15,
+     5.6
+    ],
+    "look": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 30
+   }
+  }
+ },
+ "run": {
+  "glb": "3d/rooms/run.glb",
+  "lightmap": "3d/rooms/run-lm.webp",
+  "lightmapNight": null,
+  "lightmapSmall": "3d/rooms/run-lm-2k.webp",
+  "lightmapNightSmall": null,
+  "lightmapIntensity": 4.0,
+  "env": "3d/rooms/run-env.webp",
+  "envNight": null,
+  "envEncoding": "rgbm8",
+  "background": "#d9b9a2",
+  "fog": null,
+  "exposure": 1.0,
+  "key": {
+   "dir": [
+    0.74,
+    0.44,
+    -0.51
+   ],
+   "color": "#ffd2a0",
+   "intensity": 6.0
+  },
+  "fill": {
+   "color": "#b9b6cf",
+   "intensity": 1.0
+  },
+  "camera": {
+   "full": {
+    "pos": [
+     0,
+     1.2,
+     4.6
+    ],
+    "look": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 28
+   },
+   "phone": {
+    "pos": [
+     0,
+     1.15,
+     5.6
+    ],
+    "look": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 30
+   }
+  }
+ },
+ "weekend": {
+  "glb": "3d/rooms/weekend.glb",
+  "lightmap": "3d/rooms/weekend-lm.webp",
+  "lightmapNight": null,
+  "lightmapSmall": "3d/rooms/weekend-lm-2k.webp",
+  "lightmapNightSmall": null,
+  "lightmapIntensity": 4.0,
+  "env": "3d/rooms/weekend-env.webp",
+  "envNight": null,
+  "envEncoding": "rgbm8",
+  "background": "#bcd3e0",
+  "fog": null,
+  "exposure": 1.0,
+  "key": {
+   "dir": [
+    -0.52,
+    0.74,
+    0.42
+   ],
+   "color": "#fff3e0",
+   "intensity": 3.4
+  },
+  "fill": {
+   "color": "#bcd6e6",
+   "intensity": 1.0
+  },
+  "camera": {
+   "full": {
+    "pos": [
+     0,
+     1.2,
+     4.6
+    ],
+    "look": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 28
+   },
+   "phone": {
+    "pos": [
+     0,
+     1.15,
+     5.6
+    ],
+    "look": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 30
+   }
+  }
+ },
+ "trip": {
+  "glb": "3d/rooms/trip.glb",
+  "lightmap": "3d/rooms/trip-lm.webp",
+  "lightmapNight": null,
+  "lightmapSmall": "3d/rooms/trip-lm-2k.webp",
+  "lightmapNightSmall": null,
+  "lightmapIntensity": 4.0,
+  "env": "3d/rooms/trip-env.webp",
+  "envNight": null,
+  "envEncoding": "rgbm8",
+  "background": "#aebfcd",
+  "fog": null,
+  "exposure": 1.0,
+  "key": {
+   "dir": [
+    0.6,
+    0.62,
+    0.5
+   ],
+   "color": "#fff0d9",
+   "intensity": 3.6
+  },
+  "fill": {
+   "color": "#b9cbe0",
+   "intensity": 1.0
+  },
+  "camera": {
+   "full": {
+    "pos": [
+     0,
+     1.2,
+     4.6
+    ],
+    "look": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 28
+   },
+   "phone": {
+    "pos": [
+     0,
+     1.15,
+     5.6
+    ],
+    "look": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 30
+   }
+  }
+ }
+}

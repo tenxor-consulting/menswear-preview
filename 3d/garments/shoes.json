@@ -1,0 +1,62 @@
+{
+ "hides": [
+  "feet"
+ ],
+ "pieces": [
+  "Left outer quarter",
+  "Left inner quarter",
+  "Left vamp",
+  "Left tongue",
+  "Left lining",
+  "Left sole",
+  "Left lace",
+  "Left eyelets",
+  "Left heel",
+  "Left sock",
+  "Right outer quarter",
+  "Right inner quarter",
+  "Right vamp",
+  "Right tongue",
+  "Right lining",
+  "Right sole",
+  "Right lace",
+  "Right eyelets",
+  "Right heel",
+  "Right sock"
+ ],
+ "baseRoom": {
+  "length": 3.4
+ },
+ "measures": {
+  "length": 29.3,
+  "sole": 3.4
+ },
+ "handles": [
+  {
+   "id": "toe",
+   "at": [
+    0.1936,
+    0.05,
+    0.2
+   ],
+   "pull": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "heel",
+   "at": [
+    0.1963,
+    0.06,
+    -0.068
+   ],
+   "pull": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ]
+}

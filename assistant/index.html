@@ -1,1 +1,27 @@
-<!doctype html><meta name="robots" content="noindex"><title>GQ</title><h1>GQ</h1>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>GQ for assistants</title>
+    <meta name="description" content="GQ's shop as an assistant sees it: ask, get dressed, buy direct." />
+    <link rel="icon" href="../icon.svg" type="image/svg+xml" />
+    <script>
+      var q = new URLSearchParams(location.search), g = function (k) { try { return localStorage.getItem(k) } catch (e) { return null } }
+      document.documentElement.dataset.theme = g("gq-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+      document.documentElement.lang = q.get("lang") || g("gq-lang") || "en"
+    </script>
+    <script src="../appearance/config.js" defer></script>
+    <script src="../appearance/launcher.js" defer></script>
+    <script type="module" crossorigin src="../assets/assistant-B-YqjiLV.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/chrome-AqTNjV3B.js">
+    <link rel="modulepreload" crossorigin href="../assets/field-UWMqdZMn.js">
+    <link rel="modulepreload" crossorigin href="../assets/button-D2AtACm7.js">
+    <link rel="modulepreload" crossorigin href="../assets/input-D_qrOEQe.js">
+    <link rel="stylesheet" crossorigin href="../assets/chrome-D-1iWYp6.css">
+    <link rel="stylesheet" crossorigin href="../assets/assistant-Db8MsZR9.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
