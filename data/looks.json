@@ -60,6 +60,7 @@
    }
   ],
   "photo": "media/p/minimal-polo/18.webp",
+  "whole": true,
   "title": {
    "en": "Monday, solved",
    "th": "จันทร์นี้รอดแล้ว",
@@ -168,6 +169,7 @@
    }
   ],
   "photo": "media/p/gq-perfectpolo-classic-collection/13.webp",
+  "whole": true,
   "title": {
    "en": "Friday with a review",
    "th": "ศุกร์นี้มีประเมินงาน",
@@ -203,6 +205,7 @@
    }
   ],
   "photo": "media/p/bear-work-pants/08.webp",
+  "whole": true,
   "title": {
    "en": "Big, tidy, on time",
    "th": "ตัวใหญ่ เนี้ยบ ตรงเวลา",
@@ -1015,6 +1018,7 @@
    }
   ],
   "photo": "media/p/minimal-sweatpants/01.webp",
+  "whole": true,
   "title": {
    "en": "Matching set",
    "th": "ใส่เป็นเซ็ต",
