@@ -38,7 +38,7 @@
       range.selectNodeContents(node)
       for (const line of range.getClientRects()) if (hit(line, zone)) taken.push([line, 12])
     }
-    for (const el of host.querySelectorAll("a,button,input,select,textarea,summary,[role=slider],[role=radio]")) { const box = el.getBoundingClientRect(); if (hit(box, zone)) taken.push([box, 0]) }
+    for (const el of host.querySelectorAll("a,button,input,select,textarea,summary,.tape,[role=slider],[role=radio]")) { const box = el.getBoundingClientRect(); if (hit(box, zone)) taken.push([box, 0]) }
     // text needs only the glyph to be clear, a control the whole button
     const free = (up) => taken.every(([box, inset]) => !hit({ left: at.left + inset, right: at.right - inset, top: at.top + inset - up, bottom: at.bottom - inset - up }, box))
     let up = 0
