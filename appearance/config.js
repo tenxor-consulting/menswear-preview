@@ -22,6 +22,39 @@
     launcher?.setAttribute("aria-label", root.lang === "th" ? "ปรับหน้าตา" : "Customize appearance")
   }).observe(root, { attributes: true, attributeFilter: ["lang"] })
 
+  // On a phone the symbol is away while the page moves, and comes back where no line and no control is under it.
+  const phone = matchMedia("(max-width: 720px)")
+  let rest = 0
+  const hit = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top
+  function aside() {
+    const button = document.querySelector("button.twb-launcher"), host = document.querySelector("#root")
+    if (!button || !host) return
+    if (!phone.matches || button.hidden) { button.style.translate = button.style.opacity = ""; return }
+    button.style.translate = ""
+    const at = button.getBoundingClientRect(), zone = { left: at.left, right: at.right, top: at.top - 260, bottom: at.bottom }, taken = []
+    const walk = document.createTreeWalker(host, NodeFilter.SHOW_TEXT), range = document.createRange()
+    for (let node; (node = walk.nextNode());) {
+      if (!node.data.trim() || !hit(node.parentElement.getBoundingClientRect(), zone)) continue
+      range.selectNodeContents(node)
+      for (const line of range.getClientRects()) if (hit(line, zone)) taken.push([line, 12])
+    }
+    for (const el of host.querySelectorAll("a,button,input,select,textarea,summary,[role=slider],[role=radio]")) { const box = el.getBoundingClientRect(); if (hit(box, zone)) taken.push([box, 0]) }
+    // text needs only the glyph to be clear, a control the whole button
+    const free = (up) => taken.every(([box, inset]) => !hit({ left: at.left + inset, right: at.right - inset, top: at.top + inset - up, bottom: at.bottom - inset - up }, box))
+    let up = 0
+    while (up <= 240 && !free(up)) up += 6
+    button.style.translate = up && up <= 240 ? `0 ${-up}px` : ""
+    button.style.opacity = up <= 240 ? "" : "0"
+  }
+  const soon = (ms) => { clearTimeout(rest); rest = setTimeout(aside, ms) }
+  addEventListener("scroll", () => { const b = phone.matches && document.querySelector("button.twb-launcher"); if (b) b.style.opacity = "0"; soon(260) }, { capture: true, passive: true })
+  addEventListener("resize", () => soon(200))
+  addEventListener("load", () => {
+    const host = document.querySelector("#root")
+    if (host) new MutationObserver(() => soon(320)).observe(host, { childList: true, subtree: true, characterData: true })
+    soon(400)
+  })
+
   // React owns the theme switches. Use them to keep the mirror lighting in sync too.
   const originalTheme = root.dataset.theme
   let mode
