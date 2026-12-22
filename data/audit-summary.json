@@ -3,7 +3,7 @@
  "captured": "gqsize.com, November 2026",
  "mistakes": 302,
  "productsWithMistake": 177,
- "averageScore": 55,
+ "averageScore": 56,
  "lowest": 27,
  "highest": 75,
  "pieces": {
@@ -69,8 +69,8 @@
   },
   "proof": {
    "full": 2,
-   "part": 58,
-   "missing": 135,
+   "part": 113,
+   "missing": 80,
    "wrong": 0
   }
  },
