@@ -1,6 +1,0 @@
-[
-  { "id": "suit", "src": "vision/samples/suit.webp", "height": 183, "name": { "en": "Tall, in a suit", "th": "ตัวสูง ใส่สูท" } },
-  { "id": "polo", "src": "vision/samples/polo.webp", "height": 183, "name": { "en": "Slim, in a polo", "th": "หุ่นเพรียว ใส่โปโล" } },
-  { "id": "shorts", "src": "vision/samples/shorts.webp", "height": 183, "name": { "en": "Off duty, in shorts", "th": "วันหยุด ใส่ขาสั้น" } },
-  { "id": "big", "src": "vision/samples/big.webp", "height": 180, "name": { "en": "Big and happy", "th": "ตัวใหญ่ ใจดี" } }
-]

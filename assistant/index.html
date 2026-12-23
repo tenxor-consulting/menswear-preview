@@ -1,28 +1,12 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>GQ for assistants</title>
-    <meta name="description" content="GQ's shop as an assistant sees it: ask, get dressed, buy direct." />
-    <link rel="icon" href="../icon.svg" type="image/svg+xml" />
-    <script>
-      var q = new URLSearchParams(location.search), g = function (k) { try { return localStorage.getItem(k) } catch (e) { return null } }
-      document.documentElement.dataset.theme = g("gq-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
-      document.documentElement.lang = q.get("lang") || g("gq-lang") || "en"
-    </script>
-    <script src="../appearance/config.js" defer></script>
-    <script src="../appearance/launcher.js" defer></script>
-    <script type="module" crossorigin src="../assets/assistant-jWk_hjv3.js"></script>
-    <link rel="modulepreload" crossorigin href="../assets/chrome-InBlS1VV.js">
-    <link rel="modulepreload" crossorigin href="../assets/field-sMSILWxF.js">
-    <link rel="modulepreload" crossorigin href="../assets/button-KQOs47yF.js">
-    <link rel="modulepreload" crossorigin href="../assets/input-BB-5hf_Q.js">
-    <link rel="modulepreload" crossorigin href="../assets/promise-D_JG3629.js">
-    <link rel="stylesheet" crossorigin href="../assets/chrome-CBq08rCL.css">
-    <link rel="stylesheet" crossorigin href="../assets/assistant-D_9Sp1Ja.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GQ has a new address</title>
+<link rel="canonical" href="https://gq-closet.tenxor.sh/assistant/">
+<script>location.replace("https://gq-closet.tenxor.sh" + (location.pathname.replace(/^\/menswear-preview(?=\/|$)/, "") || "/") + location.search + location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://gq-closet.tenxor.sh/assistant/"></noscript>
+<style>body{margin:20vh auto;max-width:28rem;padding:0 1.5rem;font:1.125rem/1.5 system-ui,sans-serif;color-scheme:light dark}</style>
+<p>This page is now at <a href="https://gq-closet.tenxor.sh/assistant/">gq-closet.tenxor.sh/assistant/</a></p>
 </html>
